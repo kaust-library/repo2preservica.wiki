@@ -1,4 +1,4 @@
-# Repository to Preservica Integration Progject
+# Repository to Preservica Integration Project
 This is a pilot project to export Repository content to Preservica for long term preservation.
 
 # **Repository package - SIP structure**
