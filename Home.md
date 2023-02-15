@@ -9,7 +9,7 @@ Export Repository packages
 * [SIP – [Repository ID]
 * [Repository SIP metadata files]
 2. Child
-[Repository primary content file]
-[Supplementary files(if present)]
+* [Repository primary content file]
+* [Supplementary files(if present)]
 
 
