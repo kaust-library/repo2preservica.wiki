@@ -4,7 +4,7 @@ This is a pilot project to export Repository content to Preservica for long term
 # Phase 1
 Export Repository packages
 
-**Repository package - SIP structure**
+## **Repository package - SIP structure**
 
 2 file folders - child nested within parent
 1.  Parent
