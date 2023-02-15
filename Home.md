@@ -16,7 +16,7 @@ Export Repository packages
 
 # Phase 2
 Setup Repository export and Preservica ingest using PyPreservica API
-#Tasks# 
+## Tasks
 1. Export test content from Repository(Rawan)
 2. Setup and test PyPreservica API ingest(Marcelo and Eamon)
 3. Assess ingest process(Eamon)
