@@ -7,6 +7,8 @@ This is a pilot project to export Repository content to Preservica for long term
 1.  Parent
 * [SIP – [Repository ID]
 * [Repository SIP metadata files]
+* [SHA256 checksum manifest for all SIP files]
+* [SHA1 checksum manifest for all SIP files]
 2. Child
 * [Repository primary content file]
 * [Supplementary files(if present)]
@@ -16,4 +18,8 @@ This is a pilot project to export Repository content to Preservica for long term
 2. Setup and test PyPreservica API ingest(Marcelo and Eamon)
 3. Assess ingest process(Eamon)
 
+### Integration plan
+1. Export 100 oldest Repository files
 
+
+2. Test ingest using PyPreservica API
