@@ -17,6 +17,7 @@ This is a pilot project to export Repository content to Preservica for long term
 1. Export test content from Repository(Rawan)
 2. Setup and test PyPreservica API ingest(Marcelo and Eamon)
 3. Assess ingest process(Eamon)
+4. Documentation(Eamon)
 
 ### Integration plan
 1. Export 100 oldest Repository files
