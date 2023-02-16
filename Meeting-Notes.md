@@ -1,3 +1,15 @@
+### Meeting notes 02/07/2023
+**Updates**
+* Rawan exported 12 test files that contain both SHA1 and SHA256 checksum manifest files
+* Marcelo is investigating on how to obtain the SHA1 metadata from Preservica to conduct the checksum verification at ingest
+
+**Actions**
+* Eamon to confirm all checksums are present in Repository export files. 
+* Eamon to review project documentation on Github
+
+***
+
+
 ### Meeting notes 01/30/2023 
 **Updates**
 * We discussed the feasibility and timeline for Repository ingest to Presevica
