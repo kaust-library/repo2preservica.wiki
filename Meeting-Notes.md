@@ -6,9 +6,9 @@
 * Rawan to setup process to generate file manifest with SHA256 checksum for Repository export – Eamon will send sample package 
 * Marcelo to test ingest of 5 Repository test files with file manifest checksums 
 * Setup process to verify Repository package ingest into Presevica 
-* Verfiy SHA256 checksums match 
-* Pass/Fail message 
-* Generate log
+1. * Verfiy SHA256 checksums match 
+1. * Pass/Fail message 
+1. * Generate log
 ***
  
 
