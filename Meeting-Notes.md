@@ -17,6 +17,9 @@
 * Development will be time consuming
 * Decision – **We will use option 1 for Repository ingests to Preservica. We will aim to develop optional two in FY23-24**
 
+***
+
+
 ### Meeting notes 01/16/2023
 **Updates**
 * Marcelo tested ingest of Repository packages to Preservica
