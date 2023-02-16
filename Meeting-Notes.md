@@ -4,12 +4,16 @@
 * Rawan provided SHA256 example to use for Preservica ingest testing
 * Marcelo confirmed ingest to Preservica is functional
 * Data structure of repository files in Preservica
-* REPOSITORY ID[10754_209405] - directory
-* REPOSITORY ID[10754_209405] - directory
-* Data – directory
-* Primary content - files
-* Metadata - files
-* **Decision – Current structure will be used for ingests. Structure, though redundant, may provide additional options when updating Repository files in Preservica. **
+* Primary directory  - REPOSITORY ID[10754_209405] - directory
+* Sub-directory 1 - REPOSITORY ID[10754_209405] - directory in Primary directory
+* Sub-directory 2 - Data – directory
+* Primary content - files in subdirectory 2
+* Metadata - files in subdirectory 1
+* Decision – **Current structure will be used for ingests. Structure, though redundant, may provide additional options when updating Repository files in Preservica**. 
+
+**Action Items**
+* Eamon to add requirements for Preservica SHA256 ingest verification to project Github.
+* Marcelo to test SHA256 ingest verification based on requirements.
 
 ### Meeting notes 12/12/2022
 **Updates**
