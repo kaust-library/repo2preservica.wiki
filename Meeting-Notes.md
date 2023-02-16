@@ -2,7 +2,7 @@
 **Updates**
 * Eamon added project documentation to project Github 
 * Marcelo continuing to investigate obtaining SHA1 checksum from Preservica bitstream
-* Discussed feasibility of doing checksum verification after ingest
+* Discussed feasibility of doing checksum verification post-ingest
 
 **Actions**
 * Eamon to confirm all checksums are present in Repository export files
