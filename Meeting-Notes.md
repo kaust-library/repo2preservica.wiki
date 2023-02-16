@@ -1,3 +1,18 @@
+### Meeting notes 01/16/2023
+**Updates**
+* Marcelo tested ingest of Repository packages to Preservica
+* Discovered an issue that the data structure of the SIP is lost during ingest and submitted a ticket to pyPreservica github
+* https://github.com/carj/pyPreservica/issues/10
+* We will need to confirm the flat structure of the ingested Repository SIP does not cause issues when trying to repopulate the Repository.
+
+**Action Items**
+* Marcelo to follow-up on pyPreservica github regarding the feasibility of generating a SHA256 checksum during ingest. Currently pyPreservica ingest generates a SHA1 checksum.
+* Marcelo to export an ingested Repository SIP from Preservica with flat structure.
+* Rawan to test repopulation of Repository from the flat structure Repository SIP.
+
+***
+
+
 ### Meeting notes 12/19/2022
 **Updates**
 * Rawan implemented SHA256 generation for Repository exports
