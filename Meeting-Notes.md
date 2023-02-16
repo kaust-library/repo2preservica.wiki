@@ -1,3 +1,16 @@
+### Meeting notes 12/19/2022
+**Updates**
+* Rawan implemented SHA256 generation for Repository exports
+* Rawan provided SHA256 example to use for Preservica ingest testing
+* Marcelo confirmed ingest to Preservica is functional
+* Data structure of repository files in Preservica
+* REPOSITORY ID[10754_209405] - directory
+* REPOSITORY ID[10754_209405] - directory
+* Data – directory
+* Primary content - files
+* Metadata - files
+* **Decision – Current structure will be used for ingests. Structure, though redundant, may provide additional options when updating Repository files in Preservica. **
+
 ### Meeting notes 12/12/2022
 **Updates**
 * Eamon added Marcelo to Preservica ingest failure notifications
