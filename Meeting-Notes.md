@@ -1,3 +1,13 @@
+### Meeting notes 12/12/2022
+**Updates**
+* Eamon added Marcelo to Preservica ingest failure notifications
+
+**Action Items**
+* Rawan to reference to Repository export SHA256 samples, emailed on Nov. 7
+* Rawan to test PHP checksum function for generating SHA256 hash
+
+***
+
 ### Meeting notes 12/5/2022
 **Updates**
 * Marcelo testing ingest script and resolving bug
