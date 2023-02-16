@@ -1,3 +1,16 @@
+### Meeting notes 02/16/2023
+**Updates**
+* Eamon added project documentation to project Github 
+* Marcelo continuing to investigate obtaining SHA1 checksum from Preservica bitstream
+* Discussed feasibility of doing checksum verification after ingest
+
+**Actions**
+* Eamon to confirm all checksums are present in Repository export files
+* Rawan to export large(100MB) Repository file for testing purposes
+
+***
+
+  
 ### Meeting notes 02/07/2023
 **Updates**
 * Rawan exported 12 test files that contain both SHA1 and SHA256 checksum manifest files
