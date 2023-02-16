@@ -1,9 +1,13 @@
 ### Meeting notes 11/22/2022
 **Updates**
 * Marcelo removed EJS credentials from ingest script and continues to work on script
+
 **Action Items**
 * Eamon to email Rawan regarding SHA256 checksum in Repository export
 * Marcelo to email Rawan with /repo/in(repository export location) information
+
+***
+
 ### Meeting notes 11/15/2022 
 **Updates**
 * 5 repository test bags/packages with SHA256 checksums are ready for testing
