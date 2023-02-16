@@ -1,3 +1,10 @@
+### Meeting notes 12/5/2022
+**Updates**
+* Marcelo testing ingest script and resolving bug
+
+**Action Items**
+* Rawan to investigate adding SHA256 checksum to Repository export
+* Eamon to add Marcelo to Preservica ingest failure notifications
 ### Meeting notes 11/22/2022
 **Updates**
 * Marcelo removed EJS credentials from ingest script and continues to work on script
