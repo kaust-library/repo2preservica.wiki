@@ -1,3 +1,22 @@
+### Meeting notes 01/30/2023 
+**Updates**
+* We discussed the feasibility and timeline for Repository ingest to Presevica
+* Option 1 – Use existing pyPreservica script
+* Pro
+* Maintains hierarchical Repository SIP folder structure
+* Is currently functional
+* Feasible for completing project in FY2023
+* Con
+* Generates SHA1 checksum at ingest
+* Option 2 – Develop our own pyPreservica script
+* Pro
+* Will enable the generation of SHA256 checksum at ingest
+* Development will benefit our current FRED ingest process
+* Con
+* Eliminates the SIP folder structure, all records are ingest at the same level
+* Development will be time consuming
+* Decision – **We will use option 1 for Repository ingests to Preservica. We will aim to develop optional two in FY23-24**
+
 ### Meeting notes 01/16/2023
 **Updates**
 * Marcelo tested ingest of Repository packages to Preservica
