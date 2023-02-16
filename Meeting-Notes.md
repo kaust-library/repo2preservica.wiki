@@ -1,5 +1,17 @@
+### Meeting notes 11/7/2022 
+**Action items** 
+* Marcelo to setup Github instance for project 
+* Daryl to export 5 Repository test packages 
+* Eamon to generate file manifest with SHA256 checksum file for 5 Repository test packages 
+* Rawan to setup process to generate file manifest with SHA256 checksum for Repository export – Eamon will send sample package 
+* Marcelo to test ingest of 5 Repository test files with file manifest checksums 
+* Setup process to verify Repository package ingest into Presevica 
+* Verfiy SHA256 checksums match 
+* Pass/Fail message 
+* Generate log 
+
 ### Meeting notes 8/15/2022
-* Action items
+**Action items**
 * Eamon to show Marcelo folder structure reference in Python script
 * Eamon and Rawan to identify and finalized files to be included in test export
 * Rawan to retest Repository export and Preservica Ingest – 1 record
