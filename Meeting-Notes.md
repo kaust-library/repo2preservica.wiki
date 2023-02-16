@@ -8,7 +8,9 @@
 * Setup process to verify Repository package ingest into Presevica 
 * Verfiy SHA256 checksums match 
 * Pass/Fail message 
-* Generate log 
+* Generate log
+***
+ 
 
 ### Meeting notes 8/15/2022
 **Action items**
