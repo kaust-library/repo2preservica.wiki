@@ -1,3 +1,14 @@
+### Meeting notes 11/15/2022 
+**Updates**
+* 5 repository test bags/packages with SHA256 checksums are ready for testing
+* Marcelo setup Github instance for project
+* Marcel is working on the Preservica ingest script
+* Removing EJS credentials
+* Rewriting script based on Repository to Preservica project requirements
+
+***
+
+
 ### Meeting notes 11/7/2022 
 **Action items** 
 * Marcelo to setup Github instance for project 
