@@ -22,6 +22,10 @@ This is a pilot project to export Repository content to Preservica for long term
 
 ### Integration plan
 1. Export 50-100 Repository files to Repository test server space
+
 a. Test push of files to Preservica via PyPreservica API
-i. Repository SIP
+
+i. Repository SIP test
+
+
 2. Test ingest using PyPreservica API
