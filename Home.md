@@ -14,7 +14,8 @@ This is a pilot project to export Repository content to Preservica for long term
 * [Repository primary content file metadata file] - Naming convention: [Primary content file name + .metadata]
 * [Supplementary files(if present)]
 
-Preservica structure
+**Preservica Structure**
+
 All Repository SIPs will be stored in a single Preservica directory.
 
 ## Tasks
