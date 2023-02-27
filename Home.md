@@ -11,6 +11,7 @@ This is a pilot project to export Repository content to Preservica for long term
 * [SHA1 checksum manifest for all SIP files]
 2. Child
 * [Repository primary content file]
+* [Repository primary content file metadata file] - Naming convention: [Primary content file name + .metadata]
 * [Supplementary files(if present)]
 
 ## Tasks
@@ -20,7 +21,7 @@ This is a pilot project to export Repository content to Preservica for long term
 4. Documentation(Eamon)
 
 ### Integration plan
-1. Export 100 oldest Repository files
-
-
+1. Export 50-100 Repository files to Repository test server space
+a. Test push of files to Preservica via PyPreservica API
+i. Repository SIP
 2. Test ingest using PyPreservica API
