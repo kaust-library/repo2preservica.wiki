@@ -14,6 +14,9 @@ This is a pilot project to export Repository content to Preservica for long term
 * [Repository primary content file metadata file] - Naming convention: [Primary content file name + .metadata]
 * [Supplementary files(if present)]
 
+Preservica structure
+All Repository SIPs will be stored in a single Preservica directory.
+
 ## Tasks
 1. Export test content from Repository(Rawan)
 2. Setup and test PyPreservica API ingest(Marcelo and Eamon)
@@ -28,5 +31,6 @@ This is a pilot project to export Repository content to Preservica for long term
 2. Test ingest using PyPreservica API
 * Test ingest verification via SHA1 checksum
 * Confirm Preservica ingest log is created and accurate
+* Investigate sending notification of ingest success/failure
 * Investigate if confirmation email can be set after successful ingest
-*
+3. 
