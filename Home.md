@@ -26,5 +26,7 @@ This is a pilot project to export Repository content to Preservica for long term
 * Investigate using test server space as holding area
 * Investigate direct ingest of files from Repository to Preservica, bypass test server space
 2. Test ingest using PyPreservica API
+* Test ingest verification via SHA1 checksum
 * Confirm Preservica ingest log is created and accurate
 * Investigate if confirmation email can be set after successful ingest
+*
