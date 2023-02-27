@@ -1,3 +1,11 @@
+### Meeting notes 02/27/2023
+**Updates**
+* Marcelo is continuing to work on SHA1 ingest verification. 
+* SHA1 checksum is missing from Repository SIP. It is required in the SIP for ingest checksum verification.
+**Actions**
+* Eamon to add and cleanup project documentation to Github wiki
+* Rawan to export large(100MB) Repository file for testing purposes
+* Rawan to investigate including SHA1 checksum in Repository SIP.
 ### Meeting notes 02/16/2023
 **Updates**
 * Eamon added project documentation to project Github 
