@@ -34,4 +34,7 @@ All Repository SIPs will be stored in a single Preservica directory.
 * Confirm Preservica ingest log is created and accurate
 * Investigate sending notification of ingest success/failure
 * Investigate if confirmation email can be set after successful ingest
-3. 
+3. Assessment
+* Identify issues
+* Resolve
+
