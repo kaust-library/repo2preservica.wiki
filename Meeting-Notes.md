@@ -6,7 +6,8 @@
 **Actions**
 * Eamon to send zip of Repository files from Preservica to Rawan for Repository repopulation testing.
 * Rawan continues to investigate including SHA1 checksum for SHA1 checksum manifest.
-* Rawan to test repopulating the Repository from exported Preservica files
+* Rawan to test repopulating the Repository from exported Preservica files.
+* Eamon to add and cleanup project documentation to Github wiki.
 
 **Discussion**
 * Next steps once ingest and repopulation have been confirmed
