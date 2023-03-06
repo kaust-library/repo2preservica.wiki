@@ -1,3 +1,19 @@
+### Meeting notes 03/06/2023
+**Updates**
+* Marcelo has successfully setup Preservica SHA1 ingest verification.
+* Rawan exported large file(100MB) for testing purposes.
+
+**Actions**
+* Eamon to send zip of Repository files from Preservica to Rawan for Repository repopulation testing.
+* Rawan continues to investigate including SHA1 checksum for SHA1 checksum manifest.
+* Rawan to test repopulating the Repository from exported Preservica files
+
+**Discussion**
+* Next steps once ingest and repopulation have been confirmed
+1. Test ingest of versioned Repository files.
+2. Determine most efficient method to run full ingest of Repository to Preservica.
+3. Determine update schedule for Repository Preservica collection. 
+
 ### Meeting notes 02/27/2023
 **Updates**
 * Marcelo is continuing to work on SHA1 ingest verification. 
