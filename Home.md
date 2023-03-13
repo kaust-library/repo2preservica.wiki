@@ -48,5 +48,5 @@ All Repository SIPs will be stored in a single Preservica directory.
 6. Full ingest of Repository to Preservica
 * Schedule full ingest of Repository files to Preservica
 * Investigate partitioning Repository collection for ease of ingest - by year, collection, resource type? Rawan and Daryl to recommend.
-* 
+* Setup monthly schedule schedule for new files and versions to be ingested to Preservica.
 
