@@ -1,3 +1,13 @@
+### Meeting notes 03/13/2023
+**Updates**
+* Marcelo has identified an issue with ingest. SIP directory is created successfully but files are not uploaded. A failure message is not generated.
+* Eamon added integration plan to wiki.
+* Eamon sent zip of Repository files to Rawan for repopulation testing.
+**Actions**
+* Rawan continues to investigate including SHA1 checksum for SHA1 checksum manifest.
+* Rawan to test repopulating the Repository from exported Preservica files.
+* Marcelo to address issue of failed upload without error message.
+ 
 ### Meeting notes 03/06/2023
 **Updates**
 * Marcelo has successfully setup Preservica SHA1 ingest verification.
