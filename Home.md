@@ -37,4 +37,16 @@ All Repository SIPs will be stored in a single Preservica directory.
 3. Assessment
 * Identify issues
 * Resolve
+* Test repopulating Repository from Preservica ingest SIPs
+4. Test ingest of Repository files with updates and new Repository files
+* Repository files are versioned when specific updates are made to the files. Versioned files Repository ID will correspond to the original ID with a version suffix.
+* Test new files can successfully be ingested to Preservica.
+5. Assessment of update ingest
+* Identify issues
+* Resolve
+* Test repopulating Repository from Preservica ingest versioned SIPs
+6. Full ingest of Repository to Preservica
+* Schedule full ingest of Repository files to Preservica
+* Investigate partitioning Repository collection for ease of ingest - by year, collection, resource type? Rawan and Daryl to recommend.
+* 
 
