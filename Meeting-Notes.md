@@ -4,6 +4,7 @@
 * Rawan tested repopulation from Preservica files.
 * The metadata structure that is exported and ingested to Preservica from the Repository is not sufficient for repopulation. This should be resolved when the Repository is upgraded to DSpace 7.
 * Marcelo continues to test the ingest process. It is successful but we need to confirm if there is an ingest limit of 10 files.
+
 **Decision - Addressing the metadata structure export issue will be put on pause until after the DSpace 7 upgrade has completed. Scheduled to finish May 19, 2023. Once addressed we can proceed with ingesting Repository content to Preservica. ** 
 
 **Actions**
