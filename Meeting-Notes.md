@@ -1,3 +1,10 @@
+### Meeting notes 4/5/2023
+**Updates**
+* Marcelo tested and confirmed there is not a limit on the number of uploads. Script pauses 2 minutes between ingests and successfully uploads 10+ SIPs.
+
+**Actions**
+* Eamon to email Rawan to request 5 versioned SIPs for update testing.
+
 ### Meeting notes 03/23/2023
 **Updates**
 * Rawan has addressed missing SHA1 checksum. It is present in Repository exports.
