@@ -1,3 +1,8 @@
+### Meeting notes 5/15/2023
+**Updates**
+* Rawan provided 6 repository items for testing purposes
+* Marcelo to develop a two part ingest process. Ingest and verification will be done with separate actions. A book keeping function will need to be developed to monitor files during ingest and verification. 
+
 ### Meeting notes 4/5/2023
 **Updates**
 * Marcelo tested and confirmed there is not a limit on the number of uploads. Script pauses 2 minutes between ingests and successfully uploads 10+ SIPs.
