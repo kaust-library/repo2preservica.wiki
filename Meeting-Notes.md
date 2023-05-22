@@ -1,3 +1,7 @@
+### Meeting notes 5/22/2023
+**Updates**
+* Marcelo has flagged an issue with the Preservica API. It now requires 2 factor authentication to perform ingests. He is unable to perform test ingests until a solution is found. A ticket with the Preservica help desk has been submitted.
+
 ### Meeting notes 5/15/2023
 **Updates**
 * Rawan provided 6 repository items for testing purposes
