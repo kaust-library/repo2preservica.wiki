@@ -1,3 +1,9 @@
+### Meeting notes 5/29/2023
+**Updates**
+* Marcelo has resolved the API 2FA ingest issue.
+* Marcelo is investigating an issue with the checksum manifest files. They are failing the ingest verification process.
+* Rawan updated that the Repository upgrade is 50% complete.
+
 ### Meeting notes 5/22/2023
 **Updates**
 * Marcelo has flagged an issue with the Preservica API. It now requires 2 factor authentication to perform ingests. He is unable to perform test ingests until a solution is found. A ticket with the Preservica help desk has been submitted.
