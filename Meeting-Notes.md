@@ -1,3 +1,9 @@
+### Meeting notes 6/06/2023
+**Updates**
+* Rawan identified issue with checksum manifest files. Requires the generation of two checksum files. 1 file for the primary content/data files. 1 file for the checksum files.
+* Marcelo continues to work on the two part ingest process.
+* Meetings will be put on hold until the Repository upgrade is complete.
+
 ### Meeting notes 5/29/2023
 **Updates**
 * Marcelo has resolved the API 2FA ingest issue.
